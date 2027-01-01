@@ -1,0 +1,318 @@
+NOTE detail [01-bibliotheque] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [01b-ecran] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Curseur dans la recherche a l'ouverture
+OK     Selecteur : Accueil + 12 applis dans l'ordre (Accueil, Check, Index, Access, Trame, Linear, Format, Joint, Masse, Membrane, Strate, Maquette, Repère)
+NOTE detail [02-selecteur] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [02-selecteur] chevauchement button.inline-flex.min-h-10 « 6 à vérifier » / a.relative.flex « CheckNotes & tâches »
+NOTE detail [02-selecteur] chevauchement input.h-11.w-full «  » / a.relative.flex « IndexFiches techniques »
+NOTE detail [02-selecteur] chevauchement input.h-11.w-full «  » / a.relative.flex « AccessAnnuaire fournisseu »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « Toutes » / a.relative.flex « TrameRépartition de perça »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « Toutes » / a.relative.flex « LinearMise en barre »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « Favoris 0 » / a.relative.flex « TrameRépartition de perça »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « Favoris 0 » / a.relative.flex « LinearMise en barre »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « À vérifier 6 » / a.relative.flex « TrameRépartition de perça »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « À vérifier 6 » / a.relative.flex « LinearMise en barre »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « Colles & Mastics » / a.relative.flex « TrameRépartition de perça »
+NOTE detail [02-selecteur] chevauchement button.inline-flex.shrink-0 « Colles & Mastics » / a.relative.flex « LinearMise en barre »
+NOTE detail [02-selecteur] chevauchement a.inline-flex.min-h-10 « Sika : voir dans Access » / a.relative.flex « JointDilatation et joints »
+NOTE detail [02-selecteur] chevauchement a.inline-flex.min-h-10 « Sika : voir dans Access » / a.relative.flex « MassePoids des éléments »
+NOTE detail [02-selecteur] chevauchement button.a-survol.inline-flex « Comparer » / a.relative.flex « JointDilatation et joints »
+NOTE detail [02-selecteur] chevauchement button.a-survol.inline-flex « Comparer » / a.relative.flex « MassePoids des éléments »
+ECHEC  Pied de page (Index v2.57 · À propos · 2026 · Sauvegarde · Raccourcis · Suggestion / bug)
+OK     Plus de de « fiche au hasard » ni de tuiles
+OK     Recherche « etancheite » : 2 fiche(s) (2)
+OK     Recherche « hft 140 » : 1 fiche(s) (1)
+OK     Recherche « chevilles » : 3 fiche(s) (3)
+OK     Recherche « 24-118 » : 1 fiche(s) (1)
+OK     Recherche « poser » : 1 fiche(s) (1)
+OK     Filtre « À vérifier » : 6 fiches (6)
+OK     Accessibilite bibliotheque : aucun defaut grave
+OK     Tri par défaut « Par famille » : une section colorée par famille, aucune carte perdue (initial famille · h2.famille 5 · cartes 9)
+OK     Vue « Toutes » : chaque carte a le nom de sa famille en couleur
+OK     Tri « Par fournisseur » : une section par fournisseur, dans l'ordre alphabétique (EJOT | HFT | ISOVER | SIKA | WÜRTH)
+OK     Tri « Par fournisseur » : toutes les cartes restent affichées
+OK     Accessibilite bibliotheque-par-fournisseur : aucun defaut grave
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+NOTE detail [03-apercu-pdf] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [04-comparer] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Sans compte : pas de sauvegarde JSON, message « compte requis »
+OK     Aucune fenetre native du navigateur (0)
+OK     Hors ligne : copie locale affichee (5937 ms)
+NOTE detail [05-hors-ligne-copie] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Telephone : aucun debordement horizontal (0 px )
+OK     Telephone : cibles tactiles assez grandes
+OK     Accessibilite telephone : aucun defaut
+OK     Lien d'evitement « Aller a la recherche » au premier Tab
+OK     Copie du lien d'une fiche
+OK     Explication de la mention de fraicheur
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Telephone : fenetre « Apercu PDF » sans debordement (0 px ;  ; page 0 )
+NOTE detail [16-Apercu-PDF] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [16-Apercu-PDF] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [16-Apercu-PDF] tronque p.min-w-0.truncate : Fabrique Suisse de Produits Chimiques pour la Cons
+NOTE detail [16-Apercu-PDF] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [16-Apercu-PDF] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [16-Apercu-PDF] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [16-Apercu-PDF] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Apercu-PDF] chevauchement a.bandeau-onglet.active « Bibliothèque » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Apercu-PDF] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Apercu-PDF] chevauchement a.bandeau-onglet « Listes » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Apercu-PDF] chevauchement button.bandeau-statut.ouvert « test@bureau.ch » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Apercu-PDF] chevauchement button.bandeau-btn « Déconnexion » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Apercu-PDF] chevauchement button.inline-flex.items-center «  » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Apercu-PDF] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.h-9 «  »
+NOTE detail [16-Apercu-PDF] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.min-h-9 « Modifier »
+NOTE detail [16-Apercu-PDF] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.min-h-9 « Modifier »
+NOTE detail [16-Apercu-PDF] chevauchement button.a-survol.inline-flex «  » / a.inline-flex.min-h-9 « Nouvel onglet »
+NOTE detail [16-Apercu-PDF] chevauchement button.a-survol.inline-flex «  » / a.inline-flex.min-h-9 « Télécharger »
+NOTE detail [16-Apercu-PDF] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center «  »
+NOTE detail [16-barre-comparer] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [16-barre-comparer] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [16-barre-comparer] tronque p.min-w-0.truncate : Fabrique Suisse de Produits Chimiques pour la Cons
+NOTE detail [16-barre-comparer] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [16-barre-comparer] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [16-barre-comparer] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [16-barre-comparer] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-barre-comparer] chevauchement a.bandeau-onglet.active « Bibliothèque » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-barre-comparer] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-barre-comparer] chevauchement a.bandeau-onglet « Listes » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-barre-comparer] chevauchement button.bandeau-statut.ouvert « test@bureau.ch » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-barre-comparer] chevauchement button.bandeau-btn « Déconnexion » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-barre-comparer] chevauchement button.inline-flex.items-center «  » / select.h-10.rounded-md « Par famillePar fournisseu »
+OK     Telephone : barre de comparaison avec noms longs sans debordement de page (0 px)
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Telephone : fenetre « Comparaison » sans debordement (0 px ;  ; page 0 )
+NOTE detail [16-Comparaison] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [16-Comparaison] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [16-Comparaison] tronque p.min-w-0.truncate : Fabrique Suisse de Produits Chimiques pour la Cons
+NOTE detail [16-Comparaison] tronque button.inline-flex.items-center : Mastic polyuréthane monocomposant haute performanc
+NOTE detail [16-Comparaison] tronque span.text-sm.font-medium : Mastic polyuréthane monocomposant haute performanc
+NOTE detail [16-Comparaison] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [16-Comparaison] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [16-Comparaison] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [16-Comparaison] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Comparaison] chevauchement a.bandeau-onglet.active « Bibliothèque » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Comparaison] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Comparaison] chevauchement a.bandeau-onglet « Listes » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Comparaison] chevauchement button.bandeau-statut.ouvert « test@bureau.ch » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Comparaison] chevauchement button.bandeau-btn « Déconnexion » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Comparaison] chevauchement button.inline-flex.items-center «  » / select.h-10.rounded-md « Par famillePar fournisseu »
+NOTE detail [16-Comparaison] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center «  »
+NOTE detail [16-Comparaison] chevauchement button.inline-flex.items-center « Comparer les produits » / button.inline-flex.items-center « Fermer le comparateur »
+OK     Telephone : fenetre « Fiches a relire » sans debordement (0 px ;  ; page 0 )
+NOTE detail [16-Fiches-a-relire] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [16-Fiches-a-relire] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [16-Fiches-a-relire] tronque p.min-w-0.truncate : Fabrique Suisse de Produits Chimiques pour la Cons
+NOTE detail [16-Fiches-a-relire] tronque div.truncate.font-medium : Mastic polyuréthane monocomposant haute performanc
+NOTE detail [16-Fiches-a-relire] tronque div.truncate.text-xs : Fabrique Suisse de Produits Chimiques pour la Cons
+NOTE detail [16-Fiches-a-relire] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [16-Fiches-a-relire] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [16-Fiches-a-relire] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [16-Fiches-a-relire] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Fiches-a-relire] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « Toutes » / button.inline-flex.items-center « Fiche »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « Favoris 0 » / button.inline-flex.items-center « Fiche »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « Favoris 0 » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « À vérifier 7 » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « Membranes & Étanchéité » / button.inline-flex.items-center « Fiche »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « Membranes & Étanchéité » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [16-Fiches-a-relire] chevauchement button.inline-flex.shrink-0 « Profilés & Accessoires » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [16-Fiches-a-relire] chevauchement button.a-survol.inline-flex « Comparée » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [16-Fiches-a-relire] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center « Toujours valable »
+OK     Telephone : fenetre « Supprimer fiche nom long » sans debordement (0 px ;  ; page 0 )
+NOTE detail [16-Supprimer-fiche-nom-long] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [16-Supprimer-fiche-nom-long] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [16-Supprimer-fiche-nom-long] tronque p.min-w-0.truncate : Fabrique Suisse de Produits Chimiques pour la Cons
+NOTE detail [16-Supprimer-fiche-nom-long] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [16-Supprimer-fiche-nom-long] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement button.inline-flex.shrink-0 « Colles & Mastics » / button.inline-flex.items-center « Mettre à la corbeille »
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement button.inline-flex.shrink-0 « Fixations & Chevilles » / button.inline-flex.items-center « Mettre à la corbeille »
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement button.inline-flex.shrink-0 « Membranes & Étanchéité » / button.inline-flex.items-center « Annuler »
+NOTE detail [16-Supprimer-fiche-nom-long] chevauchement button.inline-flex.shrink-0 « Profilés & Accessoires » / button.inline-flex.items-center « Annuler »
+NOTE detail [17-ajout-telephone] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [17-ajout-telephone] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [17-ajout-telephone] tronque input : 
+NOTE detail [17-ajout-telephone] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [17-ajout-telephone] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [17-ajout-telephone] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [17-ajout-telephone] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [17-ajout-telephone] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.min-h-10 « Ajouter une fiche » / input.flex.h-9 «  »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.min-h-10 « Relire maintenant » / button.flex.h-9 « Sélectionner »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.min-h-10 « Relire maintenant » / button.inline-flex.items-center «  »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.min-h-10 « Plus tard » / button.flex.h-9 « Sélectionner »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.min-h-10 « Plus tard » / button.inline-flex.items-center «  »
+NOTE detail [17-ajout-telephone] chevauchement input.h-11.w-full «  » / input.flex.h-9 «  »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.shrink-0 « Colles & Mastics » / input.flex.h-9 «  »
+NOTE detail [17-ajout-telephone] chevauchement button.inline-flex.shrink-0 « Fixations & Chevilles » / input.flex.h-9 «  »
+NOTE detail [17-ajout-telephone] chevauchement a.inline-flex.min-h-10 « Sika : voir dans Access » / button.inline-flex.items-center « Sélectionner des projets… »
+NOTE detail [17-ajout-telephone] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.items-center « Sélectionner des projets… »
+NOTE detail [17-ajout-telephone] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center « Sélectionner des projets… »
+NOTE detail [17-ajout-telephone] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center «  »
+OK     Telephone : fenetre Ajouter une fiche sans debordement (0 px ; page 0)
+OK     Telephone : l'adresse du bandeau est visible et ouvre Mon compte
+OK     Telephone : la fenetre Mon compte s'ouvre
+OK     Rappel : bandeau « à relire ce mois-ci » affiché (2 fiches à relire ce mois-ci
+
+Relire maintenant
+Plus tard)
+NOTE detail [18-rappel] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Rappel : « Relire maintenant » ouvre les fiches à relire
+OK     Rappel : « Plus tard » le masque
+OK     Rappel : reste masqué après rechargement (jusqu'au mois suivant)
+OK     Tri « Nom » : ordre alphabétique (Bande butyle | Cheville HFT 8x140 | Ejot SDK2)
+OK     Tri « Vérifiées il y a le plus longtemps » : une fiche de 30 mois en tête (ISORESIST 1000 031 F | Profilé de départ alu)
+OK     Tri « Vérifiées le plus récemment » : une fiche du jour en tête (Sikaflex-11 FC+ | Ejot SDK2)
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Lecteur : position « 1 / n » affichée (1 / 6)
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Lecteur : « suivante » passe à la fiche 2 (2 / 6)
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Lecteur : flèche gauche revient à la fiche 1 (1 / 6)
+OK     Lecteur : lien « nouvel onglet » présent
+NOTE detail [19-lecteur] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Telephone : lecteur PDF sans débordement (0 px ; )
+NOTE detail [20-lecteur-telephone] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [20-lecteur-telephone] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [20-lecteur-telephone] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [20-lecteur-telephone] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [20-lecteur-telephone] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [20-lecteur-telephone] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [20-lecteur-telephone] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+OK     Fournisseur « Sika » : lien vers Access (https://outils-hn.github.io/Access/?fournisseur=acc-sika)
+OK     Lien Access : s'ouvre dans un nouvel onglet
+OK     « Würth » retrouve « WÜRTH » (accents et majuscules)
+OK     Fournisseur absent d'Access (Ejot) : simple texte, pas de lien
+NOTE detail [21-lien-access] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Hors ligne : le lien Access reste grâce à la copie locale (articles 9 ; liens fournisseur 6 ; SIKA : VOIR DANS ACCESS Comparer Mastic MS 40 extérieur À jour · vérifiée le 01.01.2027)
+OK     Visiteur : pas de crayon de modification
+OK     Compte valide : crayon sur la carte
+OK     Le crayon ouvre « Modifier la fiche » par-dessus la bibliotheque (http://127.0.0.1:8080/)
+OK     La fenetre est pre-remplie avec la fiche
+NOTE detail [22-crayon-fenetre] tronque input : 
+NOTE detail [22-crayon-fenetre] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [22-crayon-fenetre] chevauchement input.h-11.w-full «  » / button.absolute.right-3 «  »
+NOTE detail [22-crayon-fenetre] chevauchement input.h-11.w-full «  » / button.flex.h-9 « Sika »
+NOTE detail [22-crayon-fenetre] chevauchement input.h-11.w-full «  » / button.inline-flex.items-center «  »
+NOTE detail [22-crayon-fenetre] chevauchement input.h-11.w-full «  » / button.flex.h-9 « Colles & Mastics »
+NOTE detail [22-crayon-fenetre] chevauchement button.inline-flex.shrink-0 « Fixations & Chevilles » / input.flex.h-9 «  »
+NOTE detail [22-crayon-fenetre] chevauchement button.inline-flex.shrink-0 « Membranes & Étanchéité » / input.flex.h-9 «  »
+NOTE detail [22-crayon-fenetre] chevauchement button.inline-flex.shrink-0 « Profilés & Accessoires » / input.flex.h-9 «  »
+NOTE detail [22-crayon-fenetre] chevauchement button.inline-flex.shrink-0 « Isolants » / input.flex.h-9 «  »
+NOTE detail [22-crayon-fenetre] chevauchement button.a-survol.inline-flex «  » / input.flex.h-9 «  »
+OK     Enregistrement envoye a la base (PATCH products, DELETE product_projects, POST product_projects)
+OK     Fenetre refermee, recherche conservee
+OK     La carte affiche le nouveau nom
+OK     Telephone : crayon d'au moins 36 px (36x40)
+OK     Telephone : fenetre de modification sans debordement (0 px ;  ; page 0)
+NOTE detail [23-crayon-telephone] orphelin « mois-ci » dans p.min-w-0.flex-1 : à relire ce mois-ci
+NOTE detail [23-crayon-telephone] orphelin « internes. » dans p.text-[11px].leading-relaxed : Uniquement des fiches techniques publiques de fournisseurs :
+NOTE detail [23-crayon-telephone] tronque button.bandeau-statut.ouvert : test@bureau.ch
+NOTE detail [23-crayon-telephone] tronque input : 
+NOTE detail [23-crayon-telephone] libelle sur 2 lignes button.inline-flex.min-h-10 : Relire maintenant
+NOTE detail [23-crayon-telephone] libelle sur 2 lignes button.inline-flex.min-h-10 : Plus tard
+NOTE detail [23-crayon-telephone] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-statut.ouvert « test@bureau.ch »
+NOTE detail [23-crayon-telephone] chevauchement a.bandeau-onglet.active « Bibliothèque » / button.bandeau-btn « Déconnexion »
+NOTE detail [23-crayon-telephone] chevauchement a.bandeau-onglet « Listes » / button.bandeau-btn « Déconnexion »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « 6 à vérifier » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « Ajouter une fiche » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « Relire maintenant » / button.flex.h-9 « Sika »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « Relire maintenant » / button.inline-flex.items-center «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « Relire maintenant » / button.flex.h-9 « Colles & Mastics »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « Plus tard » / button.flex.h-9 « Colles & Mastics »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.min-h-10 « Plus tard » / button.inline-flex.items-center «  »
+NOTE detail [23-crayon-telephone] chevauchement input.h-11.w-full «  » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.shrink-0 « Toutes » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.shrink-0 « Favoris 0 » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.shrink-0 « À vérifier 6 » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.shrink-0 « Colles & Mastics » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement button.inline-flex.shrink-0 « Fixations & Chevilles » / input.flex.h-9 «  »
+NOTE detail [23-crayon-telephone] chevauchement select.h-10.rounded-md « Par famillePar fournisseu » / button.inline-flex.items-center « 1 projet sélectionné »
+NOTE detail [23-crayon-telephone] chevauchement select.h-10.rounded-md « Par famillePar fournisseu » / button.inline-flex.items-center «  »
+NOTE detail [23-crayon-telephone] chevauchement a.inline-flex.min-h-10 « Sika : voir dans Access » / button.inline-flex.items-center « 1 projet sélectionné »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.items-center « 1 projet sélectionné »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex « Comparer » / button.ml-0.5.rounded «  »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center « 1 projet sélectionné »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex «  » / button.ml-0.5.rounded «  »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center «  »
+NOTE detail [23-crayon-telephone] chevauchement button.py-2.5.text-left « À jour · vérifiée le 01.0 » / button.inline-flex.items-center « Enregistrer les modificat »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.items-center « Annuler »
+NOTE detail [23-crayon-telephone] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center « Annuler »
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Lecteur : crayon present pour un compte valide
+OK     Le crayon ouvre « Modifier la fiche » par-dessus le PDF
+OK     Enregistrement envoye, le PDF reste ouvert
+OK     Le titre du lecteur est mis a jour
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Visiteur : pas de crayon dans le lecteur
+OK     Fiches à relire : 5 fiches proposées, les plus anciennes (5)
+NOTE detail [15-fiches-a-relire] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [15-fiches-a-relire] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.items-center « Fiche »
+NOTE detail [15-fiches-a-relire] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [15-fiches-a-relire] chevauchement button.inline-flex.flex-1 « Ouvrir la fiche » / button.inline-flex.items-center « Fiche »
+NOTE detail [15-fiches-a-relire] chevauchement button.inline-flex.flex-1 « Ouvrir la fiche » / button.inline-flex.items-center « Toujours valable »
+NOTE detail [15-fiches-a-relire] chevauchement a.inline-flex.items-center « Site » / button.inline-flex.items-center « Toujours valable »
+OK     « Toujours valable » enregistre la vérification
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+ECHEC  Aucune erreur JavaScript (Cannot read properties of undefined (reading 'indexOf'))
+OK     Lien ?fiche= : seule la fiche demandée, PDF ouvert
+NOTE detail [14-lien-fiche] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Lien vers une fiche disparue : message clair
+OK     « Voir toutes les fiches » revient à la bibliothèque
+OK     Lien ?q= : recherche pré-remplie (3 fiches) (3)
+OK     Hors ligne sans copie : message et Réessayer
+NOTE detail [06-connexion] chevauchement input.flex.h-9 «  » / button.absolute.right-0 «  »
+OK     Inscription : prénom, nom, email, mot de passe
+NOTE detail [06b-inscription] chevauchement input.flex.h-9 «  » / button.absolute.right-0 «  »
+OK     Mot de passe oublié : lien envoyé
+OK     Page nouveau mot de passe sans lien : message clair
+OK     Accessibilite connexion : aucun defaut grave
+NOTE detail [07-bibliotheque-compte] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Accessibilite bibliotheque-compte : aucun defaut grave
+OK     Onglets : Bibliotheque et Listes, plus d'Administration
+OK     Ajouter une fiche : fenetre ouverte sur la bibliotheque
+NOTE detail [07b-ajout] tronque input : 
+NOTE detail [07b-ajout] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+NOTE detail [07b-ajout] chevauchement input.h-11.w-full «  » / button.flex.h-9 « Sélectionner »
+NOTE detail [07b-ajout] chevauchement input.h-11.w-full «  » / button.inline-flex.items-center «  »
+NOTE detail [07b-ajout] chevauchement button.inline-flex.shrink-0 « Fixations & Chevilles » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.inline-flex.shrink-0 « Membranes & Étanchéité » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.inline-flex.shrink-0 « Profilés & Accessoires » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.inline-flex.shrink-0 « Isolants » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.a-survol.inline-flex «  » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.a-survol.inline-flex « Comparer » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.py-2.5.text-left « À vérifier · dernière vér » / button.inline-flex.items-center « Sélectionner des projets… »
+NOTE detail [07b-ajout] chevauchement button.ml-auto.inline-flex « C'est vérifié » / button.inline-flex.items-center « Sélectionner des projets… »
+NOTE detail [07b-ajout] chevauchement a.inline-flex.min-h-10 « Isover : voir dans Access » / input.flex.h-9 «  »
+NOTE detail [07b-ajout] chevauchement button.a-survol.inline-flex «  » / button.inline-flex.items-center « Enregistrer le produit »
+NOTE detail [07b-ajout] chevauchement button.a-survol.inline-flex « Comparer » / button.inline-flex.items-center « Enregistrer le produit »
+NOTE detail [07b-ajout] chevauchement a.inline-flex.min-h-10 « Sika : voir dans Access » / button.inline-flex.items-center « Enregistrer le produit »
+OK     Noter dans Check : ouvre Check avec le produit, le fournisseur et le lien de la fiche
+OK     Supprimer : fenetre Épure
+NOTE detail [08-supprimer] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Fiche mise a la corbeille (pas supprimee) (PATCH products)
+OK     Corbeille affichee avec Restaurer
+NOTE detail [09-corbeille] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Restauration
+OK     Aucune fenetre native (bibliotheque) (0)
+OK     Ancienne adresse /admin : redirige vers la bibliotheque (http://127.0.0.1:8080/)
+NOTE detail [10-config] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Accessibilite config : aucun defaut grave
+OK     Listes : nombre de fiches affiché sur chaque ligne
+OK     Listes : la confirmation de suppression indique le nombre de fiches
+OK     Configuration : plus de section Comptes ni Historique, lien vers le Tableau de bord de l'Accueil
+OK     Avec compte : sauvegarde JSON telechargee (index-sauvegarde-2027-01-01.json)
+OK     Mon compte : changement d'email demandé, confirmation par lien
+OK     Non-admin : Configuration sans la section Comptes
+OK     Compte non validé : écran d'attente sur les Listes
+NOTE detail [12-compte-en-attente] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
+OK     Compte non validé : pas d'ajout ni de corbeille
+OK     Compte non validé : pas de bouton « Vérifiée » sur les fiches
+OK     400 fiches : saisie fluide (< 300 ms par frappe) (44 / 47 / 48 ms)
+OK     Mode sombre retenu
+NOTE detail [11-sombre] libelle sur 2 lignes button.bandeau-btn.!hidden : RechercherCtrl K
